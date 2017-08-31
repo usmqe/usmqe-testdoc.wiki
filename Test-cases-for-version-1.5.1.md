@@ -22,7 +22,7 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get.html'>api/tendrl/user_get.rst</a></td><td>fbalak</td><td>FAIL</td><td><a href="https://github.com/Tendrl/api/issues/251">/Tendrl/api/issues/251</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repoclosure.html'>minimal-acceptance/rpm/repoclosure.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repo_packagelist.html'>minimal-acceptance/rpm/repo_packagelist.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmdeplint.html'>minimal-acceptance/rpm/rpmdeplint.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmdeplint.html'>minimal-acceptance/rpm/rpmdeplint.rst</a></td><td>fbalak</td><td>FAIL</td><td><a href="https://github.com/Tendrl/commons/issues/705">Tendrl/commons/issues/705</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmlint.html'>minimal-acceptance/rpm/rpmlint.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/yum_install.html'>minimal-acceptance/rpm/yum_install.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/system-integration/systemd/service.tendrl_server.elementary_check.html'>system-integration/systemd/service.tendrl_server.elementary_check.rst</a></td><td></td><td></td><td></td><td></td></tr>
