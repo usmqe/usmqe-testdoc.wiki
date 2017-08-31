@@ -16,10 +16,10 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get_nonexistent.html'>api/tendrl/tasks_get_nonexistent.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get.html'>api/tendrl/tasks_get.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get_subtasks.html'>api/tendrl/tasks_get_subtasks.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_add.html'>api/tendrl/user_add.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_delete.html'>api/tendrl/user_delete.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get_negative.html'>api/tendrl/user_get_negative.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get.html'>api/tendrl/user_get.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_add.html'>api/tendrl/user_add.rst</a></td><td>fbalak</td><td>PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_delete.html'>api/tendrl/user_delete.rst</a></td><td>fbalak</td><td>PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get_negative.html'>api/tendrl/user_get_negative.rst</a></td><td>fbalak</td><td>PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get.html'>api/tendrl/user_get.rst</a></td><td>fbalak</td><td>FAIL</td><td>https://github.com/Tendrl/api/issues/251</td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repoclosure.html'>minimal-acceptance/rpm/repoclosure.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repo_packagelist.html'>minimal-acceptance/rpm/repo_packagelist.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmdeplint.html'>minimal-acceptance/rpm/rpmdeplint.rst</a></td><td></td><td></td><td></td><td></td></tr>
