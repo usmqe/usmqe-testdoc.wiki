@@ -36,7 +36,7 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/alerting/smtp_checks.html'>web/alerting/smtp_checks.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/alerting/snmp_checks.html'>web/alerting/snmp_checks.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/cluster_forgot.html'>web/tendrl/cluster_forgot.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/cluster_import.html'>web/tendrl/cluster_import.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/cluster_import.html'>web/tendrl/cluster_import.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/gluster_brick_status.html'>web/tendrl/gluster_brick_status.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/gluster_volume_status.html'>web/tendrl/gluster_volume_status.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl-grafana/clusters_dashboard.html'>web/tendrl-grafana/clusters_dashboard.rst</a></td><td></td><td></td><td></td><td></td></tr>
