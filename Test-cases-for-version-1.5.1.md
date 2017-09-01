@@ -8,10 +8,10 @@
 <th>issues</th>
 </tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/cluster_import.html'>api/tendrl/cluster_import.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_as_user.html'>api/tendrl/login_as_user.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_negative.html'>api/tendrl/login_negative.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_positive.html'>api/tendrl/login_positive.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/logout.html'>api/tendrl/logout.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_as_user.html'>api/tendrl/login_as_user.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_negative.html'>api/tendrl/login_negative.rst</a></td><td>dahorak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_positive.html'>api/tendrl/login_positive.rst</a></td><td>dahorak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/logout.html'>api/tendrl/logout.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get_invalid_id.html'>api/tendrl/tasks_get_invalid_id.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get_nonexistent.html'>api/tendrl/tasks_get_nonexistent.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/tasks_get.html'>api/tendrl/tasks_get.rst</a></td><td></td><td></td><td></td><td></td></tr>
@@ -20,8 +20,8 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_delete.html'>api/tendrl/user_delete.rst</a></td><td>fbalak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get_negative.html'>api/tendrl/user_get_negative.rst</a></td><td>fbalak</td><td> :white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/user_get.html'>api/tendrl/user_get.rst</a></td><td>fbalak</td><td> :red_circle: FAIL</td><td><a href="https://github.com/Tendrl/api/issues/251">api/issues/251</a></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repoclosure.html'>minimal-acceptance/rpm/repoclosure.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repo_packagelist.html'>minimal-acceptance/rpm/repo_packagelist.rst</a></td><td>dahorak</td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repoclosure.html'>minimal-acceptance/rpm/repoclosure.rst</a></td><td>dahorak</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/commons/issues/705">commons/issues/705</a></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/repo_packagelist.html'>minimal-acceptance/rpm/repo_packagelist.rst</a></td><td>dahorak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmdeplint.html'>minimal-acceptance/rpm/rpmdeplint.rst</a></td><td>fbalak</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/commons/issues/705">commons/issues/705</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/rpmlint.html'>minimal-acceptance/rpm/rpmlint.rst</a></td><td>fbalak</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/node-agent/issues/576">node-agent/issues/576</a>, <a href="https://github.com/Tendrl/gluster-integration/issues/351">gluster-integration/issues/351</a>, <a href="https://github.com/Tendrl/commons/issues/681">commons/issues/681</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/minimal-acceptance/rpm/yum_install.html'>minimal-acceptance/rpm/yum_install.rst</a></td><td></td><td></td><td></td><td></td></tr>
