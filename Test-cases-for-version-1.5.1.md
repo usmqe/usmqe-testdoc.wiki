@@ -58,6 +58,6 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/multiuser_user_create.html'>web/tendrl/multiuser_user_create.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_create.html'>web/tendrl/user_create.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_delete.html'>web/tendrl/user_delete.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_edit.html'>web/tendrl/user_edit.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td>https://github.com/Tendrl/ui/issues/552</td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_password.html'>web/tendrl/user_password.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_edit.html'>web/tendrl/user_edit.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td>https://github.com/Tendrl/ui/issues/552 https://github.com/Tendrl/ui/issues/553</td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_password.html'>web/tendrl/user_password.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td>https://github.com/Tendrl/ui/issues/553</td><td></td></tr>
 </table>
