@@ -60,4 +60,5 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_delete.html'>web/tendrl/user_delete.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/ui/issues/556">ui/issues/556</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_edit.html'>web/tendrl/user_edit.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/ui/issues/552">ui/issues/552</a>, <a href="https://github.com/Tendrl/ui/issues/553">ui/issues/553</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/user_password.html'>web/tendrl/user_password.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/ui/issues/553">ui/issues/553</a></td><td></td></tr>
+<tr><td></td><td></td><td></td><td><a href="https://github.com/Tendrl/api/issues/256">api/issues/256</a></td></tr>
 </table>
