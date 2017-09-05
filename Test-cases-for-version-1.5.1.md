@@ -45,7 +45,7 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl-grafana/hosts_dashboard.html'>web/tendrl-grafana/hosts_dashboard.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl-grafana/links_to_grafana.html'>web/tendrl-grafana/links_to_grafana.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/hosts_page_check.html'>web/tendrl/hosts_page_check.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_as_user.html'>web/tendrl/login_as_user.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_as_user.html'>web/tendrl/login_as_user.rst</a></td>ltrilety<td></td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative_empty_password.html'>web/tendrl/login_negative_empty_password.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative_empty.html'>web/tendrl/login_negative_empty.rst</a></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative.html'>web/tendrl/login_negative.rst</a></td><td></td><td></td><td></td><td></td></tr>
