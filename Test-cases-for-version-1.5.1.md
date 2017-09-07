@@ -49,8 +49,8 @@
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative_empty_password.html'>web/tendrl/login_negative_empty_password.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative_empty.html'>web/tendrl/login_negative_empty.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_negative.html'>web/tendrl/login_negative.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_positive_enter.html'>web/tendrl/login_positive_enter.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_positive.html'>web/tendrl/login_positive.rst</a></td><td>mkudlej</td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_positive_enter.html'>web/tendrl/login_positive_enter.rst</a></td><td>mkudlej</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/login_positive.html'>web/tendrl/login_positive.rst</a></td><td>mkudlej</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/logout.html'>web/tendrl/logout.rst</a></td><td>mkudlej</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/multiuser_cluster_import.html'>web/tendrl/multiuser_cluster_import.rst</a></td><td>mkudlej</td><td>:red_circle: FAIL</td><td><a href="https://github.com/Tendrl/node-agent/issues/605">node-agent/issues/605</a></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/web/tendrl/multiuser_login.html'>web/tendrl/multiuser_login.rst</a></td><td>mkudlej</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
