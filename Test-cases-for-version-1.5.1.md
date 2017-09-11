@@ -8,7 +8,7 @@
 <th>issues</th>
 </tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/cluster_import.html'>api/tendrl/cluster_import.rst</a></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_as_user.html'>api/tendrl/login_as_user.rst</a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_as_user.html'>api/tendrl/login_as_user.rst</a></td><td>ltrilety</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_negative.html'>api/tendrl/login_negative.rst</a></td><td>dahorak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/login_positive.html'>api/tendrl/login_positive.rst</a></td><td>dahorak</td><td>:white_check_mark: PASS</td><td></td><td></td></tr>
 <tr><td><a href='https://usmqe-testdoc.readthedocs.io/en/latest/api/tendrl/logout.html'>api/tendrl/logout.rst</a></td><td></td><td></td><td></td><td></td></tr>
